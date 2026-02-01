@@ -8,9 +8,9 @@ export default function Navbar() {
 
     const navLinks = [
         { name: 'Home', href: '/#' },
-        { name: 'Features', href: '/#features' },
-        { name: 'Pricing', href: '/#pricing' },
-        { name: 'FAQ', href: '/#faq' },
+        { name: 'Book Appointment', href: '/#appointment' },
+        { name: 'Slots', href: '/#slots' },
+        { name: 'Specialization', href: '/#Specialization' },
     ];
 
     return (
@@ -22,7 +22,7 @@ export default function Navbar() {
         >
             <div className='max-w-6xl mx-auto flex items-center justify-between bg-black/50 backdrop-blur-md border border-white/4 rounded-2xl p-3'>
                 <a href='/#'>
-                    <img src='/logo.svg' alt="logo" className="h-8" />
+                    <img src='/logo.png' alt="logo" className="h-8" />
                 </a>
 
                 <div className='hidden md:flex items-center gap-8 text-sm font-medium text-gray-300'>
